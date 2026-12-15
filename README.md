@@ -2,7 +2,7 @@
 
 A quiet, book-like web edition of *英伦十记* (*Ten Essays on Britain*) and its postscript *不列颠之梦* (*A Dream of Britannia*)—tracing ten years across Great Britain from Oxford to the Scottish Highlands.
 
-- **Live Site:** https://saturnvoyage.github.io/british-chronicles/
+- **Live Site:** https://saturnvoyage.github.io/chronicles/
 - **Author:** Hilda Xiao (Originally published on WeChat: 兔博之土星漫游)
 - **License:** [CC BY-NC-ND 4.0](./LICENSE) (Text & Artwork — No Modifications) · MIT License (Source Code)
 - **Last Updated:** 15 Dec 2026
