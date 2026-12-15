@@ -1,11 +1,19 @@
 # 英伦十记 · British Chronicles
 
-A quiet, book-like web edition of *英伦十记* (*Ten Essays on Britain*) and its postscript *不列颠之梦* (*A British Dream*)—tracing ten years across Great Britain from Oxford to the Scottish Highlands.
+A quiet, book-like web edition of *英伦十记* (*Ten Essays on Britain*) and its postscript *不列颠之梦* (*A Dream of Britannia*) — tracing ten years across Great Britain from Oxford to the Scottish Highlands.
 
 - **Live Site:** https://saturnvoyage.github.io/british-chronicles/
 - **Author:** Hilda Xiao (Originally published on WeChat: 兔博之土星漫游)
 - **License:** [CC BY-NC-ND 4.0](./LICENSE) (Text & Artwork — No Modifications) · MIT License (Source Code)
 - **Last Updated:** 15 Dec 2026
+
+---
+
+## Copyright & License
+
+© 2026 Hilda Xiao. Originally published on WeChat Official Account「兔博之土星漫游」.  
+All literary text and map artwork are licensed under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/) — sharing with attribution is permitted for non-commercial purposes; modifications and derivative works are not allowed.  
+Reader source code is licensed under the MIT License. See [`LICENSE`](./LICENSE) for details.
 
 ---
 
@@ -61,10 +69,3 @@ npm run build
 npm run preview
 ```
 
----
-
-## Copyright & License
-
-© 2026 Hilda Xiao. Originally published on WeChat Official Account「兔博之土星漫游」.  
-All literary text and map artwork are licensed under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/) — sharing with attribution is permitted for non-commercial purposes; modifications and derivative works are not allowed.  
-Reader source code is licensed under the MIT License. See [`LICENSE`](./LICENSE) for details.
