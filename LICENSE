@@ -1,0 +1,59 @@
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+(CC BY-NC-ND 4.0)
+
+Copyright (c) 2026 Hilda Xiao
+Originally published on WeChat Official Account: 兔博之土星漫游
+
+========================================================================
+1. LITERARY WORKS & ARTWORK (content/*, public/map-gb.webp, public/og-cover.png)
+========================================================================
+
+All essays, prose, and custom map artwork in this repository are licensed
+under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+International License (CC BY-NC-ND 4.0).
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format
+    in its complete, unmodified form.
+
+Under the following terms:
+  - Attribution — You must give appropriate credit to Hilda Xiao
+    (WeChat: 兔博之土星漫游) and provide a link to this license.
+  - NonCommercial — You may not use the material for commercial purposes.
+  - NoDerivatives — You may NOT remix, adapt, edit, translate, or
+    distribute any modified version of the essays or artwork without
+    prior written permission from the author.
+
+中文说明：
+本仓库内全部散文文稿与定制舆图作品采用「知识共享 署名-非商业性使用-禁止演绎 4.0 国际
+许可协议（CC BY-NC-ND 4.0）」。允许在保留作者署名（Hilda Xiao / 公众号「兔博之土星漫游」）
+及出处链接的前提下非商业完整转载，禁止对原文或图像进行任何修改、删改、改编或二次演绎，
+亦禁止用于商业用途。
+
+Full legal text:
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+========================================================================
+2. SOURCE CODE (src/*, index.html, vite.config.js)
+========================================================================
+
+The web reader source code and layout scripts are licensed under the
+MIT License.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
