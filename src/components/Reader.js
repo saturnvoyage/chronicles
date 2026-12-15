@@ -169,10 +169,7 @@ export function createReader({
                   <span class="nav-dir">← 上一篇</span>
                   <span class="nav-title">${prevChapter.title}</span>
                 </button>`
-              : `<button type="button" class="chapter-nav-btn" data-home>
-                  <span class="nav-dir">← 返回</span>
-                  <span class="nav-title">扉页</span>
-                </button>`
+              : ''
           }
         </div>
         <div>
@@ -182,13 +179,14 @@ export function createReader({
                   <span class="nav-dir">下一篇 →</span>
                   <span class="nav-title">${nextChapter.title}</span>
                 </button>`
-              : `<button type="button" class="chapter-nav-btn is-next" data-home>
-                  <span class="nav-dir">终章 →</span>
-                  <span class="nav-title">返回扉页</span>
-                </button>`
+              : ''
           }
         </div>
       </nav>
+
+      <div class="reader-home-row">
+        <button type="button" class="reader-home-btn" data-home>回到扉页</button>
+      </div>
 
       <footer class="reader-colophon">${BOOK_META.copyright}</footer>
     </article>

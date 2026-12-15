@@ -83,7 +83,7 @@ function renderCover() {
   header.className = 'cover-header';
   header.innerHTML = `
     <h1 class="book-title">${BOOK_META.title}</h1>
-    <p class="book-byline">${BOOK_META.author} · ${BOOK_META.year}</p>
+    <p class="book-byline">by ${BOOK_META.author} · ${BOOK_META.year}</p>
   `;
   left.appendChild(header);
 
